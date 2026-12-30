@@ -28,3 +28,9 @@ in YAML.
 <p align="center">
 Find out more on the <a href="https://docs.netgen.io/projects/site-api">documentation site</a>.
 </p>
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
+The copyright notices of the original authors stay valid.
