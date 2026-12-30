@@ -28,3 +28,9 @@ backend logic.
 <p align="center">
 Find out more on the <a href="https://docs.netgen.io/projects/site-api">documentation site</a> and join <a href="https://ezcommunity.slack.com/messages/CMWJL1V1P">#ez-site-api</a> channel on eZ Community Slack (<a href="https://ez-community-on-slack.herokuapp.com/">invite</a>).
 </p>
+
+## Copyright
+
+Copyright (C) 1998 - 2026 Exponential Foundation and 7x; All rights reserved.
+
+The copyright notices of the original authors stay valid.
